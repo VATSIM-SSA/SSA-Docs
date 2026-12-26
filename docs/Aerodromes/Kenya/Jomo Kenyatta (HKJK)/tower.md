@@ -16,7 +16,9 @@ The responsibility of Tower at King Shaka falls to the dedicated Tower ATS unit,
 !!! info "Exit Clearance"
     ZSABC, hold position, after departure Runway 06, cleared to leave the control zone to the east, not above 1500ft report overhead Tinley Manor."
 
-// insert VRP map whenever the hell I make one
+## VRP Map
+![VRP Map](vrp.png)
+
 
 ## Wake Seperation
 
